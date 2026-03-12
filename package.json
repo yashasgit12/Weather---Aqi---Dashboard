@@ -1,0 +1,33 @@
+{
+  "name": "weather-aqi-dashboard",
+  "version": "1.0.0",
+  "description": "Real-time Weather & Air Quality Prediction Dashboard — consolidates 15+ environmental metrics into a single interactive interface.",
+  "private": true,
+  "scripts": {
+    "dev":     "vite",
+    "build":   "vite build",
+    "preview": "vite preview",
+    "lint":    "eslint src --ext .js,.jsx --report-unused-disable-directives"
+  },
+  "dependencies": {
+    "react":     "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "eslint":                "^8.45.0",
+    "eslint-plugin-react":   "^7.32.2",
+    "vite":                  "^4.4.5"
+  },
+  "keywords": [
+    "weather",
+    "air-quality",
+    "aqi",
+    "dashboard",
+    "react",
+    "data-visualization",
+    "environmental"
+  ],
+  "author": "",
+  "license": "MIT"
+}
